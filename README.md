@@ -27,3 +27,4 @@ DocuMind is an AI-powered document question-answering application built using Re
 4. Stores and retrieves relevant information.
 5. Uses retrieved context to generate answers with Gemini.
 
+Key Concepts: PDF document loading, text chunking, embeddings, semantic search, vector retrieval, and Retrieval-Augmented Generation (RAG).
